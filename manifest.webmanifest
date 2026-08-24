@@ -1,0 +1,38 @@
+{
+  "name": "DueBell — EMI & Bill Reminder",
+  "short_name": "DueBell",
+  "description": "Personal monthly EMI & bill reminders. Dues stay pinned in your notifications until you mark them paid.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1b16",
+  "theme_color": "#0a1b16",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://image.qwenlm.ai/generated-images/cbc7bea7-b187-45b3-a746-060f58f1606a/_result.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://image.qwenlm.ai/generated-images/cbc7bea7-b187-45b3-a746-060f58f1606a/_result.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

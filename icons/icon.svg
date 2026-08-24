@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#0d221c"/>
+  <rect x="18" y="18" width="476" height="476" rx="102" fill="none" stroke="#1e4a3b" stroke-width="6"/>
+  <!-- sound ticks -->
+  <path d="M96 176q-22 50-9 98" fill="none" stroke="#3ecf8e" stroke-width="20" stroke-linecap="round"/>
+  <path d="M416 176q22 50 9 98" fill="none" stroke="#3ecf8e" stroke-width="20" stroke-linecap="round"/>
+  <!-- bell -->
+  <circle cx="256" cy="106" r="18" fill="#ffb528"/>
+  <path d="M256 118c-72 0-120 54-120 126v66l-27 46a17 17 0 0 0 15 26h264a17 17 0 0 0 15-26l-27-46v-66c0-72-48-126-120-126z" fill="#ffb528"/>
+  <path d="M224 392a32 32 0 0 0 64 0z" fill="#e08700"/>
+</svg>
