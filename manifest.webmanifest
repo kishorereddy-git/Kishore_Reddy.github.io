@@ -3,7 +3,7 @@
   "short_name": "DueBell",
   "description": "Personal monthly EMI & bill reminders. Dues stay pinned in your notifications until you mark them paid.",
   "start_url": "/",
-  "scope": "/",
+  "scope": "/Kishore_Reddy.github.io/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0a1b16",
@@ -11,13 +11,13 @@
   "categories": ["finance", "productivity"],
   "icons": [
     {
-      "src": "/icons/icon.svg",
+      "src": "icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon.svg",
+      "src": "icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"
